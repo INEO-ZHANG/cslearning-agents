@@ -1,0 +1,17 @@
+{
+  "name": "cslearning-agents",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/web",
+    "packages/shared-types"
+  ],
+  "scripts": {
+    "dev:all": "bash ./scripts/dev.sh",
+    "dev:web": "npm --workspace @cslearning/web run dev",
+    "stop:all": "bash ./scripts/stop.sh",
+    "build:web": "npm --workspace @cslearning/web run build",
+    "test:web": "npm --workspace @cslearning/web run test",
+    "lint:web": "npm --workspace @cslearning/web run lint"
+  }
+}

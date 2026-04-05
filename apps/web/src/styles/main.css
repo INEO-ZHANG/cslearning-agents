@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap");
+
+:root {
+  --bg: #f7f3ea;
+  --bg-soft: rgba(255, 255, 255, 0.72);
+  --card: rgba(255, 255, 255, 0.88);
+  --border: rgba(102, 78, 51, 0.12);
+  --text: #2a241d;
+  --muted: #6e6254;
+  --brand: #0f766e;
+  --brand-soft: #d6f0eb;
+  --accent: #c0841a;
+  --danger: #b45309;
+  --shadow: 0 18px 60px rgba(81, 63, 37, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "IBM Plex Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(12, 148, 136, 0.12), transparent 30%),
+    radial-gradient(circle at top right, rgba(192, 132, 26, 0.14), transparent 24%),
+    linear-gradient(180deg, #fbf8f2 0%, #f4efe4 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page-shell {
+  padding: 24px;
+}
+
+.section-title {
+  font-family: "Fraunces", "Noto Serif SC", serif;
+  font-size: 28px;
+  margin: 0;
+}
+
+.section-subtitle {
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 10px 0 0;
+}
+
+.glass-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  border-radius: 24px;
+  backdrop-filter: blur(14px);
+}
+
+.metric-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(15, 118, 110, 0.08);
+  color: var(--brand);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.soft-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.soft-grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.soft-grid.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.soft-grid.four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.fade-in-up {
+  animation: fade-up 0.45s ease both;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 960px) {
+  .soft-grid.three,
+  .soft-grid.two,
+  .soft-grid.four {
+    grid-template-columns: 1fr;
+  }
+
+  .page-shell {
+    padding: 16px;
+  }
+}
