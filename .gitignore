@@ -19,3 +19,5 @@ apps/api/htmlcov/
 apps/web/coverage/
 .logs/
 .run/
+.codex
+interview.md
